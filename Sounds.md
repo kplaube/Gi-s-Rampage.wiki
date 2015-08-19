@@ -1,5 +1,3 @@
-# Sounds
-
 We are using free sounds from [freemidi.org](https://freemidi.org) and [soundbible.com](http://soundbible.com).
 
 ## Musics
