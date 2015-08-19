@@ -1,1 +1,4 @@
-Welcome to the Gi-s-Rampage wiki!
+* [Characters](Characters)
+* [Scenarios](Scenarios)
+* [Screenplay](Screenplay)
+* [Sounds](Sounds)
